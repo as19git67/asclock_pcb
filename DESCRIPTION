@@ -1,0 +1,10 @@
+<h1>Digital Clock</h1>
+<p>A GPS module connected via serial port to a micro controller ATMega 32 to get the time from the GPS satelites. A LCD with a Newhaven compatible controller shows Time and Date.</p>
+<p>Additional sensors are:
+<ul>
+<li>Photodiode to determine if it is dark and to switch off the display in that case</li>
+<li>RTC with battery to run without GPS reception</li>
+<li>IR movement detector to switch on the display by just moving next to the device</li>
+<li>Temperature sensor (optional) to measure the room temperature</li>
+</ul>
+</p>

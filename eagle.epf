@@ -1,0 +1,26 @@
+[Eagle]
+Version="08 03 02"
+Platform="Windows"
+Globals="Globals"
+Desktop="Desktop"
+
+[Globals]
+AutoSaveProject=1
+UsedLibrary="C:/Users/anton/Documents/dev/git/asdoor_pcb/SparkFun-Sensors.lbr"
+UsedLibrary="C:/Users/anton/Documents/dev/git/asdoor_pcb/ds1307_pcf8583.lbr"
+UsedLibrary="C:/Users/anton/Documents/dev/git/asdoor_pcb/SparkFun.lbr"
+UsedLibrary="C:/Users/anton/Documents/dev/git/asdoor_pcb/SparkFun-DigitalIC.lbr"
+UsedLibrary="C:/Users/anton/Documents/dev/git/asdoor_pcb/lm43602.lbr"
+UsedLibrary="C:/Users/anton/Documents/dev/git/asdoor_pcb/raspberrypi_bastelstube_v13.lbr"
+UsedLibrary="C:/Users/anton/Documents/dev/git/asdoor_pcb/Wurth_Elektronik_Passive_rev15f.lbr"
+UsedLibrary="C:/Users/anton/Documents/dev/git/asdoor_pcb/asdoor.lbr"
+
+[Win_1]
+Type="Control Panel"
+Loc="0 0 1199 639"
+State=2
+Number=0
+
+[Desktop]
+Screen="1628 1005"
+Window="Win_1"
